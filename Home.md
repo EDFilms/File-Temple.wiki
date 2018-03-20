@@ -1,1 +1,1 @@
-Welcome to the GCAP wiki!
+Welcome to the File Temple wiki!
